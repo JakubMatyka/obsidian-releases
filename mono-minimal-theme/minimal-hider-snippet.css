@@ -1,0 +1,69 @@
+/*
+Mono Minimal snippet
+Use with:
+1) Minimal theme
+2) Minimal Theme Settings plugin
+3) Hider plugin
+*/
+
+body {
+  --radius-s: 0px;
+  --radius-m: 0px;
+  --radius-l: 0px;
+  --input-radius: 0px;
+  --tab-radius: 0px;
+  --tab-radius-active: 0px;
+  --toggle-radius: 0px;
+  --checkbox-radius: 0px;
+
+  --font-interface-theme: "Inter", "Segoe UI", "Roboto", sans-serif;
+  --font-text-theme: "Inter", "Segoe UI", "Roboto", sans-serif;
+  --line-width: 720px;
+  --file-line-width: 720px;
+}
+
+body.theme-dark {
+  --background-primary: #000000;
+  --background-secondary: #0b0b0b;
+  --background-secondary-alt: #101010;
+  --background-modifier-border: #252525;
+  --background-modifier-hover: rgba(255, 255, 255, 0.06);
+  --text-normal: #f1f1f1;
+  --text-muted: #b5b5b5;
+  --text-faint: #7e7e7e;
+  --text-accent: #ffffff;
+  --interactive-accent: #ffffff;
+  --text-on-accent: #000000;
+}
+
+body.theme-light {
+  --background-primary: #ffffff;
+  --background-secondary: #f6f6f6;
+  --background-secondary-alt: #f1f1f1;
+  --background-modifier-border: #d8d8d8;
+  --background-modifier-hover: rgba(0, 0, 0, 0.06);
+  --text-normal: #111111;
+  --text-muted: #4a4a4a;
+  --text-faint: #757575;
+  --text-accent: #000000;
+  --interactive-accent: #000000;
+  --text-on-accent: #ffffff;
+}
+
+.workspace-tab-header {
+  border-radius: 0;
+}
+
+.workspace-tab-header.is-active {
+  box-shadow: inset 0 -1px 0 var(--text-normal);
+}
+
+.nav-file-title.is-active {
+  background: var(--background-modifier-hover);
+}
+
+.tag,
+.cm-hashtag {
+  border-radius: 0;
+  border: 1px solid var(--background-modifier-border);
+}
